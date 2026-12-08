@@ -103,8 +103,11 @@ title: Research - Charles Hong
     .research-figure {
         aspect-ratio: 3 / 2;
     }
+    .research-figure-jaxbench {
+        aspect-ratio: 7 / 5;
+    }
     .research-figure-autocomp {
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 5 / 4;
     }
     .research-thumbnail {
         display: block;
@@ -157,8 +160,11 @@ title: Research - Charles Hong
             max-height: 11rem;
             object-position: left center;
         }
+        .research-figure-jaxbench .research-thumbnail {
+            max-height: 11.75rem;
+        }
         .research-figure-autocomp .research-thumbnail {
-            max-height: 12.25rem;
+            max-height: 13rem;
         }
     }
 </style>
@@ -209,7 +215,7 @@ title: Research - Charles Hong
                     <a href="https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/JAXBench">Benchmark and code</a>
                 </div>
             </div>
-            <div class="research-figure">
+            <div class="research-figure research-figure-jaxbench">
                 <img class="research-thumbnail" src="{{ '/research/images/jaxbench.webp' | relative_url }}"
                      width="1560" height="1264"
                      alt="TPU v6e roofline plot showing achieved performance and operational intensity for all 50 JAXBench workloads" loading="lazy" decoding="async">
