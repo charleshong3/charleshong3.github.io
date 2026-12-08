@@ -12,7 +12,7 @@ order: 9
 
 ### Link to the blog post: [https://riseproject.dev/2026/07/27/saltyrn-turning-neon-kernels-into-fast-verified-rvv-code-with-llms/](https://riseproject.dev/2026/07/27/saltyrn-turning-neon-kernels-into-fast-verified-rvv-code-with-llms/){:target="_blank" rel="noopener"}
 
-We wrote about **SALTyRN** for the [RISE Project blog](https://riseproject.dev/){:target="_blank" rel="noopener"}. SALTyRN uses LLMs to translate Arm Neon SIMD kernels into RISC-V Vector (RVV) code, then searches for faster hardware-tuned variants — verifying correctness at both stages via compilation, execution on Spike, and bounded symbolic equivalence checking against the original Neon kernel. The optimization phase is driven by [Autocomp](https://github.com/ucb-bar/autocomp){:target="_blank" rel="noopener"}, which we extended with an RVV backend targeting Saturn.
+We wrote about **SALTyRN** for the [RISE Project blog](https://riseproject.dev/){:target="_blank" rel="noopener"}. SALTyRN uses LLMs to translate Arm Neon SIMD kernels into RISC-V Vector (RVV) code, then searches for faster hardware-tuned variants — verifying correctness at both stages via compilation, execution on Spike, and bounded symbolic equivalence checking against the original Neon kernel. The optimization phase is driven by [Autocomp](https://github.com/ucb-bar/autocomp){:target="_blank" rel="noopener"}, which we extended with an RVV backend targeting the Saturn vector processor.
 
 > The translation from Neon to RVV is easy to get only half right. [...] Preserving the computation does not automatically mean using the target architecture effectively.
 
