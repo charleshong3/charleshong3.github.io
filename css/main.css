@@ -58,8 +58,9 @@ a:hover {
     text-underline-offset: 0.15em;
 }
 h1 {
-    font-size: 2.2em;
+    font-size: clamp(2.125rem, 5.5vw, 2.5rem);
     color: #2c3e50;
+    line-height: 1.2;
     margin-bottom: 0.5em;
     font-weight: 700;
     letter-spacing: -0.5px;
@@ -163,40 +164,57 @@ img {
     width: 55%;
 }
 
+.blog-post {
+    overflow-wrap: anywhere;
+}
+
+.blog-post img {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.blog-post pre {
+    overflow-x: auto;
+}
+
 @media screen and (max-width: 1080px) {
-    body:not(.responsive-page) {
-      width: 90%;
-      max-width: 90%;
-      margin: 20px auto;
-      font-size: 1.8em; /* Increases base font size */
+    body {
+        margin: 20px auto;
     }
-  
-    :where(body:not(.responsive-page)) h1 {
-      font-size: 2.4em;
+
+    .center,
+    img {
+        width: 90%;
+        height: auto;
     }
-  
-    :where(body:not(.responsive-page)) h2 {
-      font-size: 1.8em;
+
+    .code-container {
+        width: 90%;
     }
-  
-    :where(body:not(.responsive-page)) h3 {
-      font-size: 1.4em;
+
+    figcaption {
+        max-width: 100%;
     }
-  
-    :where(body:not(.responsive-page)) :is(p, ul, li, figcaption) {
-      font-size: 1.1em;
+}
+
+@media screen and (max-width: 680px) {
+    .blog-post table {
+        display: block;
+        width: max-content;
+        max-width: 100%;
+        overflow-x: auto;
     }
-  
-    :where(body:not(.responsive-page)) .center,
-    :where(body:not(.responsive-page)) img {
-      width: 90%;
-      height: auto;
+}
+
+@media screen and (max-width: 460px) {
+    body > nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0 0.35rem;
     }
-    :where(body:not(.responsive-page)) .code-container {
-      width: 90%;
+
+    body > nav li {
+        margin-right: 0;
     }
-  
-    :where(body:not(.responsive-page)) figcaption {
-      max-width: 100%;
-    }
-  }
+}

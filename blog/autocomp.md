@@ -181,7 +181,7 @@ Following phase 1, we have a plan that outlines the specific transformation for 
     <img src="images_autocomp/image5.gif" 
          alt="Autocomp's beam search"
          class="center"
-         style="width:600px;height:350px;object-fit: cover;object-position: center;border: 1px solid #ccc;border-radius: 8px;background-color:#ffffff;padding-left:20px;">
+         style="width:600px;aspect-ratio:12 / 7;object-fit: cover;object-position: center;border: 1px solid #ccc;border-radius: 8px;background-color:#ffffff;padding-left:20px;">
 </figure>
 
 ## Survival of the Fastest (and Correct): Beam Search

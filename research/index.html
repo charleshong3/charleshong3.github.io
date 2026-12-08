@@ -1,12 +1,8 @@
 ---
 layout: default
 title: Research - Charles Hong
-responsive: true
 ---
 <style>
-    body.responsive-page:has(.research-page) {
-        max-width: 860px;
-    }
     .research-page {
         --research-ink: #172c42;
         --research-muted: #536170;
@@ -23,10 +19,6 @@ responsive: true
     .research-intro h1 {
         grid-column: 1 / -1;
         margin: 0 0 0.1rem;
-        color: var(--research-ink);
-        font-size: clamp(2.125rem, 5.5vw, 3rem);
-        line-height: 1.1;
-        letter-spacing: -0.045em;
     }
     .research-intro p {
         max-width: 38em;
@@ -171,17 +163,6 @@ responsive: true
         }
         .research-figure-autocomp .research-thumbnail {
             max-height: 12.25rem;
-        }
-    }
-    @media (max-width: 460px) {
-        body.responsive-page:has(.research-page) > nav ul {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 0 0.35rem;
-        }
-        body.responsive-page:has(.research-page) > nav li {
-            margin-right: 0;
         }
     }
 </style>
